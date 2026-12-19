@@ -1,0 +1,17 @@
+{
+  "name": "Reino na Mesa",
+  "short_name": "Reino",
+  "description": "Defenda seu castelo com as próprias mãos pela câmera.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#1b120b",
+  "theme_color": "#1b120b",
+  "lang": "pt-BR",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
